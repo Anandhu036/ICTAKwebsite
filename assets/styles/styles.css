@@ -1,0 +1,116 @@
+body{
+    background-image: url("../images/bgi.jpg");
+    
+    background-size: cover;
+    
+}
+header{
+    background-color: black;
+}
+#logo{
+    margin-left: 80px;
+   margin-top: 10px;
+   margin-bottom: 10px;
+}
+nav{
+    float: right;
+    margin-right: 20px;
+    margin-top: 30px;
+}
+.navigation a{
+    
+    
+    border: 1px solid white;
+    text-decoration: none;
+    color: white;
+    
+    margin: 10px;
+    padding: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.navigation a:hover{
+    background-color: teal;
+    color: black;
+    
+}
+.side{
+    color: white;
+    width :50%;
+    float: left;
+    margin: 100px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.side h3{
+
+   margin-bottom: 15px;
+}
+.side ul li{
+    list-style-type: disc;
+    ;
+}
+.mylogin{
+    width: 15%;
+    float: right;
+    margin-top: 60px;
+    margin-right: 100px;
+    padding: 30px;
+    border: 1px solid red;
+    background-color: beige;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.mylogin h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+#log{
+    width: 90%;
+    
+    background-color: dodgerblue;
+    color: white;
+    border: none;
+    height: 1cm;
+}
+.container{
+    margin-top: 550px;
+    margin-left: 60px;
+
+
+    
+}
+.p-block a{
+    text-decoration: none;
+    color: red;
+    
+}
+.p-block {
+    border-radius: 10px;
+    float: left;
+    border: 3px solid white;
+    padding: 1.5%;
+    width: 20%;
+    margin-left:6px;
+    height: 6.5cm;
+    background-color: white;
+    opacity: 0.8;
+
+}
+.p-block h4{
+    text-align: center;
+    margin-bottom: 10px;
+}
+.p-block{
+   text-align: justify;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin-top: 65%;  
+    height: 1cm;
+    padding-top: 2px;
+    size: 10px;
+    padding-bottom: 20px
+    ;
+    
+    
+}
